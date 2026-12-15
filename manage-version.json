@@ -1,24 +1,24 @@
 {
   "product": "108.BIM.MANAGE",
-  "version": "2.18.8",
+  "version": "2.18.9",
   "release_date": "2026-12-15",
   "revit_versions": [
     2025,
     2026
   ],
-  "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.8/108-BIM-MANAGE-Setup-2.18.8-2026-12-15-x64.exe",
-  "sha256": "324F581B1BB288658DBCFED3EBB9D73D06824CC9DA50A393F8865C4352165764",
-  "release_notes": "Install 2.18.8 once to enable automatic updates. MANAGE checks at startup, downloads verified updates for your Revit year and applies them when you close Revit. You can switch to notifications only in Account / Update.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.9/108-BIM-MANAGE-Setup-2.18.9-2026-12-15-x64.exe",
+  "sha256": "08A6C8C9B795D0C39F15C59C570C9C162510DBE807489FA673FBA4AE8C3553AD",
+  "release_notes": "Close MANAGE tool windows. In Account choose Download update, then Install downloaded update. Compatible commands activate when Revit is idle. Keep Revit and AutoCAD open.",
   "live_packages": {
     "2025": {
       "loader_contract": 1,
-      "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.8/108-BIM-MANAGE-Runtime-2.18.8-Revit2025.zip",
-      "sha256": "9835CA9FFB5E56BA34E0D6F7E55BCAE7112F5B1C3D47447362175957F4370921"
+      "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.9/108-BIM-MANAGE-Runtime-2.18.9-Revit2025.zip",
+      "sha256": "2642E2C7F26677FB2859702CDFC83A7033801637E0F213FB523FC7F6D3AD63ED"
     },
     "2026": {
       "loader_contract": 1,
-      "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.8/108-BIM-MANAGE-Runtime-2.18.8-Revit2026.zip",
-      "sha256": "4F93C1929D632B9B97B04C838E969A5469C08610DA662A34FDCEE4AB99CC3E65"
+      "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.9/108-BIM-MANAGE-Runtime-2.18.9-Revit2026.zip",
+      "sha256": "39DD102DB171E66323D2C9F39A697B1DB0AB989AF2985734F705735445CD0144"
     }
   }
 }
