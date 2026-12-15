@@ -4,11 +4,12 @@
   "release_date": "2026-12-15",
   "revit_versions": [
     2025,
-    2026
+    2026,
+    2027
   ],
-  "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.9/108-BIM-MANAGE-Setup-2.18.9-2026-12-15-x64.exe",
-  "sha256": "08A6C8C9B795D0C39F15C59C570C9C162510DBE807489FA673FBA4AE8C3553AD",
-  "release_notes": "Close MANAGE tool windows. In Account choose Download update, then Install downloaded update. Compatible commands activate when Revit is idle. Keep Revit and AutoCAD open.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.9/108-BIM-MANAGE-Setup-2.18.9-Revit2025-2027-x64.exe",
+  "sha256": "5E9B513F78CAF13186470E3F9A567C28D32420398C0D436209F26459D87018E0",
+  "release_notes": "Revit 2027 support added. Use the new Full Setup once to add MANAGE to a new Revit year. For existing compatible installations, close MANAGE tool windows and use Update Now with Revit and AutoCAD open.",
   "live_packages": {
     "2025": {
       "loader_contract": 1,
@@ -19,6 +20,15 @@
       "loader_contract": 1,
       "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.9/108-BIM-MANAGE-Runtime-2.18.9-Revit2026.zip",
       "sha256": "39DD102DB171E66323D2C9F39A697B1DB0AB989AF2985734F705735445CD0144"
+    },
+    "2027": {
+      "loader_contract": 1,
+      "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.9/108-BIM-MANAGE-Runtime-2.18.9-Revit2027.zip",
+      "sha256": "133668776AFA36FDF85C7E995B73AACCC039FA606F42681E85B705F62162A06C"
     }
+  },
+  "update_now": {
+    "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.9/108-BIM-MANAGE-UpdateNow-2.18.9-Revit2025-2027.exe",
+    "sha256": "31ACC6304A630400CF0065C0C7D373743A8BB935973EAAF403E08D170BE3502C"
   }
 }
