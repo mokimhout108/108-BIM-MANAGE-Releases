@@ -1,34 +1,34 @@
 {
   "product": "108.BIM.MANAGE",
-  "version": "2.18.12",
+  "version": "2.18.13",
   "release_date": "2026-12-18",
   "revit_versions": [
     2025,
     2026,
     2027
   ],
-  "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.12/108-BIM-MANAGE-Setup-2.18.12-Revit2025-2027-x64.exe",
-  "sha256": "056CA79CABF68361319A25BF137B5281A954BC238A47F140617F7F18709BB762",
-  "release_notes": "BIM2CAD adds AutoCAD 2018–2021 engines, improved installation detection and recovery for failed batches. Close MANAGE windows before updating. Confirm the new version in Account / Update.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.13/108-BIM-MANAGE-Setup-2.18.13-Revit2025-2027-x64.exe",
+  "sha256": "E9343A34BA1BC575E8E4DA3527A40B2053D748D2A49F7F3685A7182513B3BF66",
+  "release_notes": "Fixes a BIM2CAD batch-reading error in AutoCAD 2018–2024 and restores Retry with saved DWGs when AutoCAD diagnostics appear in the report. Close MANAGE dialogs before updating, then confirm 2.18.13 in Account.",
   "live_packages": {
     "2025": {
       "loader_contract": 1,
-      "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.12/108-BIM-MANAGE-Runtime-2.18.12-Revit2025.zip",
-      "sha256": "A2AEB2FBA500A7CB488C1BC503AE84F6C484F14DDE450605897067687DA39676"
+      "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.13/108-BIM-MANAGE-Runtime-2.18.13-Revit2025.zip",
+      "sha256": "A427463CC677B0086E3D4B5A72EBECE0E32864B87C53CC6D2DE0D8A9409EE23D"
     },
     "2026": {
       "loader_contract": 1,
-      "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.12/108-BIM-MANAGE-Runtime-2.18.12-Revit2026.zip",
-      "sha256": "B8A2F56B8CF350ACAE2DBD19161401FF7E3D73A513005B1667421D62DC377F71"
+      "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.13/108-BIM-MANAGE-Runtime-2.18.13-Revit2026.zip",
+      "sha256": "C36C44DF1586BE98D2AB427400530B27BF274223E9110FD7183209937BC9363C"
     },
     "2027": {
       "loader_contract": 1,
-      "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.12/108-BIM-MANAGE-Runtime-2.18.12-Revit2027.zip",
-      "sha256": "A8D57DCC449C7BB8BBB71CAD068184DAECC3E9EEEC091EFC9C54C78ED13D2608"
+      "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.13/108-BIM-MANAGE-Runtime-2.18.13-Revit2027.zip",
+      "sha256": "F3460BE034EC470E438696ED62888AECBA3B7561E5DEB77BA13605558A38260B"
     }
   },
   "update_now": {
-    "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.12/108-BIM-MANAGE-UpdateNow-2.18.12-Revit2025-2027.exe",
-    "sha256": "A9938185B5A0FB4F9D1CE8BF4D36B4284E59C71D319B40F986518F1B39F6BEA9"
+    "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.13/108-BIM-MANAGE-UpdateNow-2.18.13-Revit2025-2027.exe",
+    "sha256": "435F3CEB107AE4BB49E7BADC80BC982089222FDED72FEC153762DD00FE8F1AF8"
   }
 }
