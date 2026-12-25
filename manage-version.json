@@ -1,34 +1,34 @@
 {
   "product": "108.BIM.MANAGE",
-  "version": "2.18.21",
+  "version": "2.18.22",
   "release_date": "2026-12-25",
   "revit_versions": [
     2025,
     2026,
     2027
   ],
-  "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.21/108-BIM-MANAGE-Setup-2.18.21-Revit2025-2027-x64.exe",
-  "sha256": "870ED57D4382130A778A3FB01319A68B536D0550B0EC0F5A9B23CC055CB4CF73",
-  "release_notes": "108 Compare reduces graphics work during orbit and zoom, keeps object ticks and expanded properties when selecting on the same page, and streamlines individual PDF exports. Snapshot images follow the preview colors. Existing preview settings are preserved.",
+  "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.22/108-BIM-MANAGE-Setup-2.18.22-Revit2025-2027-x64.exe",
+  "sha256": "D415CC54470C422B290CFECA961DBC894D632CEC947682AFF678ED92FC7FC057",
+  "release_notes": "108 Compare reads less repeated geometry, handles larger previews, and remains responsive while preparing graphics. Sheet exports improve snap-line processing and cancellation. Preview settings are preserved. The website viewer also supports importing PDFs and downloading matching DWG or DXF attachments on individual sheets.",
   "live_packages": {
     "2025": {
       "loader_contract": 1,
-      "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.21/108-BIM-MANAGE-Runtime-2.18.21-Revit2025.zip",
-      "sha256": "9C73C05E4F53626755EF931D8B2471511A6BC5EB3236E3F48AB57D4E932D52E5"
+      "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.22/108-BIM-MANAGE-Runtime-2.18.22-Revit2025.zip",
+      "sha256": "239258B78D95987655090DD0154667C3B1E6F6F76374A049B9BF8FE6682BF00F"
     },
     "2026": {
       "loader_contract": 1,
-      "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.21/108-BIM-MANAGE-Runtime-2.18.21-Revit2026.zip",
-      "sha256": "115CFD54346C4D0206297257EDEA96FB1B74C38917F8AFF69247EDF74AB09DFF"
+      "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.22/108-BIM-MANAGE-Runtime-2.18.22-Revit2026.zip",
+      "sha256": "4465E454AE82A9C16192D2A71D4560B1369C931B838834D962491381290C3370"
     },
     "2027": {
       "loader_contract": 1,
-      "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.21/108-BIM-MANAGE-Runtime-2.18.21-Revit2027.zip",
-      "sha256": "A9C110AD8981970183E5117E478BDD8934CCF59CB7E697A80CFCA887A41527D2"
+      "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.22/108-BIM-MANAGE-Runtime-2.18.22-Revit2027.zip",
+      "sha256": "2FC461BCC112C497BFCA3C764B6B855BFA3BE369ADE756B520FBB6BDBCF07E0B"
     }
   },
   "update_now": {
-    "sha256": "BE6436FDCA0B731BC727294B9114585076ABF981E77D8AD475DA55C1E32CCBF4",
-    "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.21/108-BIM-MANAGE-UpdateNow-2.18.21-Revit2025-2027.exe"
+    "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.22/108-BIM-MANAGE-UpdateNow-2.18.22-Revit2025-2027.exe",
+    "sha256": "606BB2105A353CF9C7F6685585148FAAE830934DCA9A48B03E554EA24A145988"
   }
 }
