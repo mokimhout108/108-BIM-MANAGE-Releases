@@ -1,34 +1,34 @@
-﻿{
-    "product":  "108.BIM.MANAGE",
-    "version":  "2.18.26",
-    "release_date":  "2026-12-27",
-    "revit_versions":  [
-                           2025,
-                           2026,
-                           2027
-                       ],
-    "download_url":  "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.26/108-BIM-MANAGE-Setup-2.18.26-Revit2025-2027-x64.exe",
-    "sha256":  "592F395DBED27FB5565E884C7B3C5E9696B4CA3D08897B86DA910C690FBE06E9",
-    "release_notes":  "108 QA\u0026QC Review now opens every time and keeps the chat. 108 CLASH no longer counts CAD imports and links as clashes. 108 VIEWER publishes grid names for web clash reports. New Claude API key window with Test connection.",
-    "live_packages":  {
-                          "2025":  {
-                                       "loader_contract":  1,
-                                       "download_url":  "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.26/108-BIM-MANAGE-Runtime-2.18.26-Revit2025.zip",
-                                       "sha256":  "E4E112DE5AC14018823A50EFA992DAC26C1C12CFEBE10A0E3760F5A77A29C131"
-                                   },
-                          "2026":  {
-                                       "loader_contract":  1,
-                                       "download_url":  "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.26/108-BIM-MANAGE-Runtime-2.18.26-Revit2026.zip",
-                                       "sha256":  "CFF3FD0766433EA8C6766736FBE4A7BD5D0EB530F57FE528E98D07824E5891A7"
-                                   },
-                          "2027":  {
-                                       "loader_contract":  1,
-                                       "download_url":  "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.26/108-BIM-MANAGE-Runtime-2.18.26-Revit2027.zip",
-                                       "sha256":  "B9C632383DA809DED7162D5931986D1C11507AF5A60C44D704138B2E2F426CAA"
-                                   }
-                      },
-    "update_now":  {
-                       "download_url":  "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.26/108-BIM-MANAGE-UpdateNow-2.18.26-Revit2025-2027.exe",
-                       "sha256":  "7C3677D1E7EEB4E820757A4D1AC75E5298B8AE7D8A774670F03DF285EA048B5A"
-                   }
+{
+  "product": "108.BIM.MANAGE",
+  "version": "2.18.26",
+  "release_date": "2026-12-27",
+  "revit_versions": [
+    2025,
+    2026,
+    2027
+  ],
+  "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.26/108-BIM-MANAGE-Setup-2.18.26-Revit2025-2027-x64.exe",
+  "sha256": "592F395DBED27FB5565E884C7B3C5E9696B4CA3D08897B86DA910C690FBE06E9",
+  "release_notes": "108 QA&QC Review now opens every time and keeps the chat. 108 CLASH no longer counts CAD imports and links as clashes. 108 VIEWER publishes grid names for web clash reports. New Claude API key window with Test connection.",
+  "live_packages": {
+    "2025": {
+      "loader_contract": 1,
+      "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.26/108-BIM-MANAGE-Runtime-2.18.26-Revit2025.zip",
+      "sha256": "E4E112DE5AC14018823A50EFA992DAC26C1C12CFEBE10A0E3760F5A77A29C131"
+    },
+    "2026": {
+      "loader_contract": 1,
+      "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.26/108-BIM-MANAGE-Runtime-2.18.26-Revit2026.zip",
+      "sha256": "CFF3FD0766433EA8C6766736FBE4A7BD5D0EB530F57FE528E98D07824E5891A7"
+    },
+    "2027": {
+      "loader_contract": 1,
+      "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.26/108-BIM-MANAGE-Runtime-2.18.26-Revit2027.zip",
+      "sha256": "B9C632383DA809DED7162D5931986D1C11507AF5A60C44D704138B2E2F426CAA"
+    }
+  },
+  "update_now": {
+    "download_url": "https://github.com/mokimhout108/108-BIM-MANAGE-Releases/releases/download/v2.18.26/108-BIM-MANAGE-UpdateNow-2.18.26-Revit2025-2027.exe",
+    "sha256": "7C3677D1E7EEB4E820757A4D1AC75E5298B8AE7D8A774670F03DF285EA048B5A"
+  }
 }
